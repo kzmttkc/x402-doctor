@@ -1,0 +1,71 @@
+{
+  "date": "2027-01-02",
+  "resources": 163603,
+  "today": {
+    "g": 75619,
+    "c": 4159,
+    "n": 3660,
+    "x": 933
+  },
+  "top_reasons": [
+    [
+      "no_402",
+      2371
+    ],
+    [
+      "gateway_only",
+      2368
+    ],
+    [
+      "resource_mismatch",
+      1052
+    ],
+    [
+      "unreachable",
+      933
+    ],
+    [
+      "retired",
+      671
+    ],
+    [
+      "server_error",
+      383
+    ],
+    [
+      "challenge_mismatch",
+      216
+    ],
+    [
+      "testnet_only",
+      174
+    ],
+    [
+      "price_above_advertised",
+      121
+    ],
+    [
+      "price_depends_on_request",
+      104
+    ]
+  ],
+  "payto_sanctioned": 0,
+  "payto_burn": 4,
+  "sanctions": {
+    "list": "OFAC SDN",
+    "published": "2026-12-18",
+    "addresses": 1065
+  },
+  "submitted": 184,
+  "scan_seconds": 1208,
+  "shares": {
+    "finished": 4,
+    "of": 4
+  },
+  "host_outage": [
+    {
+      "host": "pay.edge-agents.ai",
+      "endpoints": 61
+    }
+  ]
+}
